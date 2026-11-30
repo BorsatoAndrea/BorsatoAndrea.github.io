@@ -6,7 +6,7 @@ body[data-page="English"] main,body[data-page="Italiano"] main{display:grid;grid
 body[data-page="English"] main>.content-block:nth-child(1),body[data-page="Italiano"] main>.content-block:nth-child(1){grid-column:1;grid-row:1;margin:0 0 24px}
 body[data-page="English"] main>.content-block:nth-child(2),body[data-page="Italiano"] main>.content-block:nth-child(2){grid-column:2;grid-row:1;margin:0 0 24px;justify-self:end}
 body[data-page="English"] main>.content-block:nth-child(1) img,body[data-page="Italiano"] main>.content-block:nth-child(1) img{width:100%;height:285px;object-fit:cover;object-position:center 54%;aspect-ratio:16/7;border-radius:2px}
-body[data-page="English"] main>.content-block:nth-child(2) img,body[data-page="Italiano"] main>.content-block:nth-child(2) img{width:192px;height:205px;object-fit:cover;object-position:61% 42%;border-radius:2px}
+body[data-page="English"] main>.content-block:nth-child(2) img,body[data-page="Italiano"] main>.content-block:nth-child(2) img{width:192px;height:205px;object-fit:cover;object-position:50% 20%;border-radius:2px}
 body[data-page="English"] main>.content-block:nth-child(n+3),body[data-page="Italiano"] main>.content-block:nth-child(n+3){grid-column:1/-1}
 .book-trigger{display:none}.book-entry .content-block{margin-bottom:28px}.book-abstract .content-block{margin:0 0 24px}.book-original-link{display:none}
 /* Manuscript inside a monastic library, not a mere recolour */
@@ -92,7 +92,7 @@ body[data-page="Italiano"] main>.home-contact-column>.content-block:nth-child(2)
 }
 body[data-page="English"] main>.content-block:nth-child(2) img,
 body[data-page="Italiano"] main>.content-block:nth-child(2) img{
-  width:192px;height:192px;aspect-ratio:1;object-fit:cover;object-position:61% 42%;border-radius:50%;
+  width:192px;height:192px;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:50%;
 }
 @media(max-width:700px){
   body[data-page="English"] main>.content-block:nth-child(2) img,
@@ -165,7 +165,7 @@ body[data-page="Italiano"] main>.content-block.home-publications-list{
 body[data-page="English"] main>.content-block.home-portrait img,
 body[data-page="Italiano"] main>.content-block.home-portrait img{
  display:block;width:192px;height:192px;aspect-ratio:1;
- border-radius:50%;object-fit:cover;object-position:61% 42%;
+ border-radius:50%;object-fit:cover;object-position:50% 20%;
 }
 body[data-page="English"] main>.content-block.home-sunset img,
 body[data-page="Italiano"] main>.content-block.home-sunset img{
